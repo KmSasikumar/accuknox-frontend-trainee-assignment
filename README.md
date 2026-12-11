@@ -1,7 +1,7 @@
-# AccuKnox Front-End Trainee Assignment — CNAPP Dashboard
+# Cloud Security Dashboard — CNAPP Dashboard
 
 A CNAPP-style (Cloud-Native Application Protection Platform) dashboard page built
-with **React + Vite**, submitted for the AccuKnox Front-End Trainee assignment.
+with **React + Vite** — a personal project.
 
 ## What it does
 

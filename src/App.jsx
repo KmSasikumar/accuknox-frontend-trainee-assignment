@@ -107,7 +107,7 @@ export default function App() {
         <div className="brand">
           <span className="brand-mark">🛡</span>
           <div>
-            <strong>AccuKnox CNAPP</strong>
+            <strong>Cloud Security Dashboard</strong>
             <span className="brand-sub">{data.dashboard}</span>
           </div>
         </div>
@@ -266,7 +266,7 @@ export default function App() {
       )}
 
       <footer className="footer">
-        AccuKnox Front-End Trainee Assignment — CNAPP dashboard, JSON-driven (src/data/dashboard.json) ·
+        Cloud Security Dashboard — CNAPP dashboard, JSON-driven (src/data/dashboard.json) ·
         Built with React + Vite by K. Sasikumar Yadav
       </footer>
     </div>
